@@ -56,9 +56,122 @@
                                     "type": "apoli:and",
                                     "actions": [
                                         {
+                                            "type": "apoli:target_action",
+                                            "action": {
+                                                "type": "apoli:and",
+                                                "actions": [
+                                                    {
+                                                        "type": "apoli:execute_command",
+                                                        "command": "playsound minecraft:entity.generic.explode master @a ~ ~ ~ 1 0.5"
+                                                    },
+                                                    {
+                                                        "type": "apoli:execute_command",
+                                                        "command": "playsound minecraft:entity.lightning_bolt.thunder master @a ~ ~ ~ 1 ${rUni(1, 2)}"
+                                                    },
+                                                    {
+                                                        "type": "apoli:execute_command",
+                                                        "command": "playsound minecraft:entity.lightning_bolt.thunder master @a ~ ~ ~ 1 ${rUni(1, 2)}"
+                                                    },
+                                                    {
+                                                        "type": "apoli:execute_command",
+                                                        "command": "playsound minecraft:entity.lightning_bolt.thunder master @a ~ ~ ~ 1 ${rUni(1, 2)}"
+                                                    },
+                                                    {
+                                                        "type": "apoli:execute_command",
+                                                        "command": "playsound minecraft:entity.lightning_bolt.thunder master @a ~ ~ ~ 1 ${rUni(1, 2)}"
+                                                    },
+                                                    {
+                                                        "type": "apoli:spawn_particles",
+                                                        "count": "13",
+                                                        "particle": {
+                                                            "type": "apoli:custom",
+                                                            "frames": 16,
+                                                            "frame_time": 1,
+                                                            "lifetime": 16,
+                                                            "lifetime_variation": 5,
+                                                            "texture": "new_leaf:textures/particle/lightning_two.png",
+                                                            "size": 0.8,
+                                                            "size_variation": 1.5,
+                                                            "facing": "motion",
+                                                            "roll": 90,
+                                                            "color": "#4dc7ff",
+                                                            "emissive": true,
+                                                            "blend": "additive"
+                                                        },
+                                                        "spread": {
+                                                            "x": 2,
+                                                            "y": 2,
+                                                            "z": 2
+                                                        },
+                                                        "speed": 0.1,
+                                                        "space": "local",
+                                                        "offset_y": 1,
+                                                        "force": true
+                                                    },
+                                                    {
+                                                        "type": "apoli:spawn_particles",
+                                                        "count": "13",
+                                                        "particle": {
+                                                            "type": "apoli:custom",
+                                                            "frames": 16,
+                                                            "frame_time": 1,
+                                                            "lifetime": 16,
+                                                            "lifetime_variation": 5,
+                                                            "texture": "new_leaf:textures/particle/lightning_two.png",
+                                                            "size": 0.8,
+                                                            "size_variation": 1.5,
+                                                            "facing": "motion",
+                                                            "roll": 90,
+                                                            "color": "#e5ff51",
+                                                            "emissive": true,
+                                                            "blend": "additive"
+                                                        },
+                                                        "spread": {
+                                                            "x": 2,
+                                                            "y": 2,
+                                                            "z": 2
+                                                        },
+                                                        "speed": 0.1,
+                                                        "space": "local",
+                                                        "offset_y": 1,
+                                                        "force": true
+                                                    },
+                                                    {
+                                                        "type": "apoli:spawn_particles",
+                                                        "count": "13",
+                                                        "particle": {
+                                                            "type": "apoli:custom",
+                                                            "frames": 16,
+                                                            "frame_time": 1,
+                                                            "lifetime": 10,
+                                                            "lifetime_variation": 5,
+                                                            "texture": "new_leaf:textures/particle/custom_explosion.png",
+                                                            "size": 0.8,
+                                                            "size_variation": 1.5,
+                                                            "facing": "motion",
+                                                            "roll": 90,
+                                                            "color": "#ffffff",
+                                                            "emissive": true,
+                                                            "blend": "additive"
+                                                        },
+                                                        "spread": {
+                                                            "x": 2,
+                                                            "y": 2,
+                                                            "z": 2
+                                                        },
+                                                        "speed": 0.1,
+                                                        "space": "local",
+                                                        "offset_y": 1,
+                                                        "force": true
+                                                    }
+                                                ]
+                                            }
+                                        },
+                                        {
                                             "type": "apoli:add_velocity",
-                                            "x": 2,
-                                            "y": 0.8
+                                            "x": 3.5,
+                                            "y": 0.8,
+                                            "set": true
                                         }
                                     ]
                                 }
