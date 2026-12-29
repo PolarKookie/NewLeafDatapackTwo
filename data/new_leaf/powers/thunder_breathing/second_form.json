@@ -1,0 +1,82 @@
+{
+    "name": "Rice Spirit",
+    "description": "",
+    "type": "apoli:multiple",
+
+    "as": {
+        "type": "apoli:action_over_time",
+        "interval": 1,
+        "falling_action": {
+            "type": "apoli:and",
+            "actions": [
+                {
+                    "type": "apoli:loop",
+                    "action": {
+                        "type": "apoli:swing_hand",
+                        "hand": "main_hand"
+                    },
+                    "ticks": 3,
+                    "value": 3
+                },
+                {
+                    "type": "apoli:loop",
+                    "action": {
+                        "type": "apoli:execute_command",
+                        "command": "playsound minecraft:entity.player.attack.sweep master @a ~ ~ ~ 1 ${rUni(1, 2)}"
+                    },
+                    "ticks": 1,
+                    "value": 8
+                },
+                {
+                    "type": "apoli:raycast",
+                    "bientity_action": {
+                        "type": "apoli:and",
+                        "actions": [
+                            {
+                                "type": "apoli:target_action",
+                                "action": {
+                                    "type": "apoli:execute_command",
+                                    "command": "power grant @s new_leaf:thunder_breathing/second_form_target"
+                                }
+                            },
+                            {
+                                "type": "apoli:loop",
+                                "action": {
+                                    "type": "apoli:damage",
+                                    "amount": 2,
+                                    "damage_type": "cactus"
+                                },
+                                "ticks": 1,
+                                "value": 8
+                            },
+                            {
+                                "type": "apoli:delay",
+                                "ticks": 20,
+                                "action": {
+                                    "type": "apoli:and",
+                                    "actions": [
+                                        {
+                                            "type": "apoli:add_velocity",
+                                            "x": 2,
+                                            "y": 0.8
+                                        }
+                                    ]
+                                }
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "condition": {
+            "type": "apoli:key_pressed",
+            "key": "key.origins.secondary_active"
+        }
+    },
+
+    "show_both_arms": {
+        "type": "apoli:show_both_arms",
+        "ghost_arms": 6,
+        "off_hand": false
+    }
+}

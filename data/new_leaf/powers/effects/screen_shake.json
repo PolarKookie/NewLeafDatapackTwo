@@ -1,0 +1,20 @@
+{
+    "type": "apoli:multiple",
+
+    "test": {
+        "type": "apoli:modify_camera",
+        "loop": true,
+        "roll": "rUni(-(nbt[active_effects[{id:\"new_leaf:screen_shake\"}].amplifier] + 1) * (nbt[active_effects[{id:\"new_leaf:screen_shake\"}].duration] / 60), (nbt[active_effects[{id:\"new_leaf:screen_shake\"}].amplifier] + 1) * (nbt[active_effects[{id:\"new_leaf:screen_shake\"}].duration] / 60))",
+        "pitch": "rUni(-(nbt[active_effects[{id:\"new_leaf:screen_shake\"}].amplifier] + 1) * (nbt[active_effects[{id:\"new_leaf:screen_shake\"}].duration] / 60), (nbt[active_effects[{id:\"new_leaf:screen_shake\"}].amplifier] + 1) * (nbt[active_effects[{id:\"new_leaf:screen_shake\"}].duration] / 60))",
+        "yaw": "rUni(-(nbt[active_effects[{id:\"new_leaf:screen_shake\"}].amplifier] + 1) * (nbt[active_effects[{id:\"new_leaf:screen_shake\"}].duration] / 60), (nbt[active_effects[{id:\"new_leaf:screen_shake\"}].amplifier] + 1) * (nbt[active_effects[{id:\"new_leaf:screen_shake\"}].duration] / 60))"
+    },
+
+    "per": {
+        "type": "apoli:prevent_entity_render",
+        "bientity_condition": {
+            "type": "apoli:distance",
+            "compare_to": 0.1,
+            "comparison": "<="
+        }
+    }
+}

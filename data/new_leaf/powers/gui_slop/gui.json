@@ -1,0 +1,1068 @@
+{
+    "type": "origins:multiple",
+
+    "text_resource": {
+        "type": "origins:resource",
+        "min": 0,
+        "max": 6
+    },
+
+    "gui": {
+        "type": "apoli:gui",
+        "show_inventory": false,
+        "show_vanilla_background": false,
+        "height": 0,
+        "width": 0,
+        "elements": [
+            {
+                "type": "apoli:image",
+                "texture_location": "new_leaf:textures/gui/main/gui_background.png",
+                "x": 0,
+                "y": 0,
+                "width": 349,
+                "height": 187,
+                "anchor": "center"
+            },
+            {
+                "type": "apoli:image",
+                "texture_location": "new_leaf:textures/gui/main/player_holder.png",
+                "x": 128,
+                "y": -10,
+                "width": 38,
+                "height": 92,
+                "anchor": "center"
+            },
+            {
+                "type": "apoli:image",
+                "texture_location": "new_leaf:textures/gui/main/stat.png",
+                "x": -108,
+                "y": 1,
+                "width": 107,
+                "height": 116,
+                "anchor": "center"
+            },
+            {
+                "type": "apoli:image",
+                "texture_location": "new_leaf:textures/gui/main/book.png",
+                "x": 15,
+                "y": 1,
+                "width": 110,
+                "height": 135,
+                "anchor": "center"
+            },
+            {
+                "type": "apoli:image",
+                "texture_location": "new_leaf:textures/gui/main/selected_slot.png",
+                "x": -145,
+                "y": -100,
+                "width": 42,
+                "height": 16,
+                "anchor": "center"
+            },
+            {
+                "type": "apoli:text",
+                "text": "Stats",
+                "x": -115,
+                "y": -76,
+                "width": 100,
+                "height": 12,
+                "anchor": "center",
+                "color": "#FFAFFD",
+                "scale": 2.5
+            },
+
+            {
+                "type": "apoli:button",
+                "texture_location": "new_leaf:textures/gui/main/unselected_slot.png",
+                "hover_texture_location": "new_leaf:textures/gui/main/unselected_slot_covered.png",
+                "x": -102,
+                "y": -98,
+                "width": 42,
+                "height": 12,
+                "anchor": "center",
+                "action_on_press": {
+                    "type": "apoli:open_gui",
+                    "power": "new_leaf:test_gui_gui_temp"
+                }
+            },
+            {
+                "type": "apoli:button",
+                "texture_location": "new_leaf:textures/gui/main/unselected_slot.png",
+                "hover_texture_location": "new_leaf:textures/gui/main/unselected_slot_covered.png",
+                "x": -59,
+                "y": -98,
+                "width": 42,
+                "height": 12,
+                "anchor": "center"
+            },
+            {
+                "type": "apoli:button",
+                "texture_location": "new_leaf:textures/gui/main/unselected_slot.png",
+                "hover_texture_location": "new_leaf:textures/gui/main/unselected_slot_covered.png",
+                "x": -16,
+                "y": -98,
+                "width": 42,
+                "height": 12,
+                "anchor": "center"
+            },
+
+            {
+                "type": "apoli:entity",
+                "selector": "@s",
+                "x": 128,
+                "y": -10,
+                "anchor": "center"
+            },
+            {
+                "type": "apoli:text",
+                "text": "§l§n$(player)",
+                "x": 128,
+                "y": -74,
+                "anchor": "center",
+                "color": "#FFAFFD"
+            },
+            {
+                "type": "apoli:text",
+                "text": "Health: $(floor(health))/$(max_health)§l🖤",
+                "x": 128,
+                "y": 45,
+                "anchor": "center",
+                "color": "#FFAFFD"
+            },
+            {
+                "type": "apoli:text",
+                "text": "Experience: $(xp_level)",
+                "x": 128,
+                "y": 55,
+                "anchor": "center",
+                "color": "#FFAFFD"
+            },
+            {
+                "type": "apoli:text",
+                "text": "Armor: $(armor)",
+                "x": 128,
+                "y": 65,
+                "anchor": "center",
+                "color": "#FFAFFD"
+            },
+            {
+                "type": "apoli:text",
+                "text": "Applied Points: $(new_leaf:stats_agility + new_leaf:stats_strength + new_leaf:stats_endurance + new_leaf:stats_intelligence + new_leaf:stats_constitution + new_leaf:stats_willpower + new_leaf:stats_wisdom)",
+                "x": 128,
+                "y": 75,
+                "anchor": "center",
+                "color": "#FFAFFD",
+                "scale": 0.9
+            },
+
+            {
+                "type": "apoli:button",
+                "text": "§8[ Agility ]",
+                "anchor": "center",
+                "x": -5,
+                "y": -50,
+                "height": 1,
+                "width": 1,
+                "texture_location": "new_leaf:textures/projectile/blank.png"
+            },
+            {
+                "type": "apoli:button",
+                "text": "§7> More Speed",
+                "anchor": "center",
+                "x": 5,
+                "y": -40,
+                "height": 1,
+                "width": 1,
+                "texture_location": "new_leaf:textures/projectile/blank.png"
+            },
+            {
+                "type": "apoli:button",
+                "text": "§7Per Level",
+                "anchor": "center",
+                "x": -2,
+                "y": -30,
+                "height": 1,
+                "width": 1,
+                "texture_location": "new_leaf:textures/projectile/blank.png"
+            },
+            {
+                "type": "apoli:button",
+                "text": "§7> 20: Wall Jump",
+                "anchor": "center",
+                "x": 8,
+                "y": -20,
+                "height": 1,
+                "width": 1,
+                "texture_location": "new_leaf:textures/projectile/blank.png"
+            },
+            {
+                "type": "apoli:button",
+                "text": "§7> 25: Break Fall",
+                "anchor": "center",
+                "x": 11,
+                "y": -9,
+                "height": 1,
+                "width": 1,
+                "texture_location": "new_leaf:textures/projectile/blank.png"
+            },
+            {
+                "type": "apoli:button",
+                "text": "§7> 30: Wall Run",
+                "anchor": "center",
+                "x": 5,
+                "y": 2,
+                "height": 1,
+                "width": 1,
+                "texture_location": "new_leaf:textures/projectile/blank.png"
+            },
+            {
+                "type": "apoli:button",
+                "text": "§7> 40: Auto-Dodge",
+                "anchor": "center",
+                "x": 14,
+                "y": 13,
+                "height": 1,
+                "width": 1,
+                "texture_location": "new_leaf:textures/projectile/blank.png"
+            },
+            {
+                "type": "apoli:button",
+                "text": "§7> 50: Wall Jump",
+                "anchor": "center",
+                "x": 8,
+                "y": 24,
+                "height": 1,
+                "width": 1,
+                "texture_location": "new_leaf:textures/projectile/blank.png"
+            },
+
+            {
+                "type": "apoli:button",
+                "text": "Agility",
+                "anchor": "center",
+                "x": -130,
+                "y": -45,
+                "height": 9,
+                "width": 30,
+                "texture_location": "new_leaf:textures/projectile/blank.png"
+            },
+            {
+                "type": "apoli:text",
+                "anchor": "center",
+                "x": -70,
+                "y": -44,
+                "height": 7,
+                "width": 30,
+                "text": "$(new_leaf:stats_agility)",
+                "color": "#ffffff",
+                "condition": {
+                    "type": "origins:and",
+                    "conditions": [
+                        {
+                            "type": "origins:resource",
+                            "resource": "new_leaf:stats_agility",
+                            "comparison": "<=",
+                            "compare_to": 9
+                        },
+                        {
+                            "type": "origins:resource",
+                            "resource": "new_leaf:stats_agility",
+                            "comparison": "!=",
+                            "compare_to": 0
+                        }
+                    ]
+                }
+            },
+            {
+                "type": "apoli:text",
+                "anchor": "center",
+                "x": -73,
+                "y": -44,
+                "height": 7,
+                "width": 30,
+                "text": "$(new_leaf:stats_agility)",
+                "color": "#ffffff",
+                "condition": {
+                    "type": "origins:and",
+                    "conditions": [
+                        {
+                            "type": "origins:resource",
+                            "resource": "new_leaf:stats_agility",
+                            "comparison": ">",
+                            "compare_to": 9
+                        }
+                    ]
+                }
+            },
+            {
+                "__comment": "Bar One",
+                "type": "apoli:button",
+                "anchor": "center",
+                "x": -100,
+                "y": -45,
+                "texture_location": "new_leaf:textures/gui/main/minus.png",
+                "hover_texture_location": "new_leaf:textures/gui/main/minus_highlighted.png",
+                "disabled_texture_location": "new_leaf:textures/gui/main/minus_no.png",
+                "width": 9,
+                "height": 9,
+                "action_on_press": {
+                    "type": "apoli:macro",
+                    "macro": "new_leaf:stats_changed",
+                    "arguments": {
+                        "change": "agility"
+                    }
+                },
+                "action_while_pressed": {
+                    "type": "apoli:macro",
+                    "macro": "new_leaf:stats_tickd",
+                    "arguments": {
+                        "change": "agility"
+                    }
+                },
+                "action_on_release": {
+                    "type": "origins:change_resource",
+                    "resource": "new_leaf:stats_charge",
+                    "operation": "set",
+                    "change": 0
+                },
+                "press_condition": {
+                    "type": "origins:resource",
+                    "resource": "new_leaf:stats_agility",
+                    "comparison": "!=",
+                    "compare_to": 0
+                }
+            },
+            {
+                "type": "apoli:button",
+                "anchor": "center",
+                "x": -65,
+                "y": -45,
+                "texture_location": "new_leaf:textures/gui/main/plus.png",
+                "hover_texture_location": "new_leaf:textures/gui/main/plus_highlighted.png",
+                "disabled_texture_location": "new_leaf:textures/gui/main/plus_no.png",
+                "width": 9,
+                "height": 9,
+                "action_on_press": {
+                    "type": "apoli:macro",
+                    "macro": "new_leaf:stats_change",
+                    "arguments": {
+                        "change": "agility"
+                    }
+                },
+                "action_while_pressed": {
+                    "type": "apoli:macro",
+                    "macro": "new_leaf:stats_tick",
+                    "arguments": {
+                        "change": "agility"
+                    }
+                },
+                "action_on_release": {
+                    "type": "origins:change_resource",
+                    "resource": "new_leaf:stats_charge",
+                    "operation": "set",
+                    "change": 0
+                },
+                "press_condition": {
+                    "type": "origins:resource",
+                    "resource": "new_leaf:stats_agility",
+                    "comparison": "!=",
+                    "compare_to": 50
+                }
+            },
+            {
+                "type": "apoli:button",
+                "anchor": "center",
+                "x": -48,
+                "y": -45,
+                "texture_location": "new_leaf:textures/gui/main/unchecked.png",
+                "hover_texture_location": "new_leaf:textures/gui/main/unchecked_highlighted.png",
+                "width": 11,
+                "height": 11,
+                "action_on_press": {
+                    "type": "origins:change_resource",
+                    "resource": "new_leaf:stats_agility_toggled",
+                    "operation": "set",
+                    "change": 1
+                },
+                "condition": {
+                    "type": "origins:resource",
+                    "resource": "new_leaf:stats_agility_toggled",
+                    "comparison": "==",
+                    "compare_to": 0
+                }
+            },
+            {
+                "type": "apoli:button",
+                "anchor": "center",
+                "x": -48,
+                "y": -45,
+                "texture_location": "new_leaf:textures/gui/main/checked.png",
+                "hover_texture_location": "new_leaf:textures/gui/main/checked_highlighted.png",
+                "width": 11,
+                "height": 11,
+                "action_on_press": {
+                    "type": "origins:change_resource",
+                    "resource": "new_leaf:stats_agility_toggled",
+                    "operation": "set",
+                    "change": 0
+                },
+                "condition": {
+                    "type": "origins:resource",
+                    "resource": "new_leaf:stats_agility_toggled",
+                    "comparison": "==",
+                    "compare_to": 1
+                }
+            },
+            {
+                "type": "apoli:image",
+                "anchor": "center",
+                "texture_location": "new_leaf:textures/gui/main/black.png",
+                "x": -82,
+                "y": -45,
+                "width": 26,
+                "height": 9
+            },
+            {
+                "type": "apoli:image",
+                "anchor": "center",
+                "texture_location": "new_leaf:textures/gui/main/battery.png",
+                "x": -82,
+                "y": -45,
+                "width": 26,
+                "height": 7,
+                "progress": "new_leaf:stats_agility / 50"
+            },
+
+            {
+                "type": "apoli:button",
+                "text": "Strength",
+                "anchor": "center",
+                "x": -130,
+                "y": -30,
+                "height": 9,
+                "width": 30,
+                "texture_location": "new_leaf:textures/projectile/blank.png"
+            },
+            {
+                "__comment": "Bar Two",
+                "type": "apoli:button",
+                "anchor": "center",
+                "x": -100,
+                "y": -30,
+                "texture_location": "new_leaf:textures/gui/main/minus.png",
+                "hover_texture_location": "new_leaf:textures/gui/main/minus_highlighted.png",
+                "disabled_texture_location": "new_leaf:textures/gui/main/minus_no.png",
+                "width": 9,
+                "height": 9,
+                "action_on_press": {
+                    "type": "apoli:macro",
+                    "macro": "new_leaf:stats_changed",
+                    "arguments": {
+                        "change": "strength"
+                    }
+                },
+                "action_while_pressed": {
+                    "type": "apoli:macro",
+                    "macro": "new_leaf:stats_tickd",
+                    "arguments": {
+                        "change": "strength"
+                    }
+                },
+                "action_on_release": {
+                    "type": "origins:change_resource",
+                    "resource": "new_leaf:stats_charge",
+                    "operation": "set",
+                    "change": 0
+                },
+                "press_condition": {
+                    "type": "origins:resource",
+                    "resource": "new_leaf:stats_strength",
+                    "comparison": "!=",
+                    "compare_to": 0
+                }
+            },
+            {
+                "type": "apoli:button",
+                "anchor": "center",
+                "x": -65,
+                "y": -30,
+                "texture_location": "new_leaf:textures/gui/main/plus.png",
+                "hover_texture_location": "new_leaf:textures/gui/main/plus_highlighted.png",
+                "disabled_texture_location": "new_leaf:textures/gui/main/plus_no.png",
+                "width": 9,
+                "height": 9,
+                "action_on_press": {
+                    "type": "apoli:macro",
+                    "macro": "new_leaf:stats_change",
+                    "arguments": {
+                        "change": "strength"
+                    }
+                },
+                "action_while_pressed": {
+                    "type": "apoli:macro",
+                    "macro": "new_leaf:stats_tick",
+                    "arguments": {
+                        "change": "strength"
+                    }
+                },
+                "action_on_release": {
+                    "type": "origins:change_resource",
+                    "resource": "new_leaf:stats_charge",
+                    "operation": "set",
+                    "change": 0
+                },
+                "press_condition": {
+                    "type": "origins:resource",
+                    "resource": "new_leaf:stats_strength",
+                    "comparison": "!=",
+                    "compare_to": 50
+                }
+            },
+            {
+                "type": "apoli:image",
+                "anchor": "center",
+                "texture_location": "new_leaf:textures/gui/main/black.png",
+                "x": -82,
+                "y": -30,
+                "width": 26,
+                "height": 9
+            },
+            {
+                "type": "apoli:image",
+                "anchor": "center",
+                "texture_location": "new_leaf:textures/gui/main/battery.png",
+                "x": -82,
+                "y": -30,
+                "width": 26,
+                "height": 7,
+                "progress": "new_leaf:stats_strength / 50"
+            },
+
+            {
+                "type": "apoli:button",
+                "text": "Endurance",
+                "anchor": "center",
+                "x": -130,
+                "y": -15,
+                "height": 9,
+                "width": 30,
+                "texture_location": "new_leaf:textures/projectile/blank.png"
+            },
+            {
+                "__comment": "Bar Three",
+                "type": "apoli:button",
+                "anchor": "center",
+                "x": -100,
+                "y": -15,
+                "texture_location": "new_leaf:textures/gui/main/minus.png",
+                "hover_texture_location": "new_leaf:textures/gui/main/minus_highlighted.png",
+                "disabled_texture_location": "new_leaf:textures/gui/main/minus_no.png",
+                "width": 9,
+                "height": 9,
+                "action_on_press": {
+                    "type": "apoli:macro",
+                    "macro": "new_leaf:stats_changed",
+                    "arguments": {
+                        "change": "endurance"
+                    }
+                },
+                "action_while_pressed": {
+                    "type": "apoli:macro",
+                    "macro": "new_leaf:stats_tickd",
+                    "arguments": {
+                        "change": "endurance"
+                    }
+                },
+                "action_on_release": {
+                    "type": "origins:change_resource",
+                    "resource": "new_leaf:stats_charge",
+                    "operation": "set",
+                    "change": 0
+                },
+                "press_condition": {
+                    "type": "origins:resource",
+                    "resource": "new_leaf:stats_endurance",
+                    "comparison": "!=",
+                    "compare_to": 0
+                }
+            },
+            {
+                "type": "apoli:button",
+                "anchor": "center",
+                "x": -65,
+                "y": -15,
+                "texture_location": "new_leaf:textures/gui/main/plus.png",
+                "hover_texture_location": "new_leaf:textures/gui/main/plus_highlighted.png",
+                "disabled_texture_location": "new_leaf:textures/gui/main/plus_no.png",
+                "width": 9,
+                "height": 9,
+                "action_on_press": {
+                    "type": "apoli:macro",
+                    "macro": "new_leaf:stats_change",
+                    "arguments": {
+                        "change": "endurance"
+                    }
+                },
+                "action_while_pressed": {
+                    "type": "apoli:macro",
+                    "macro": "new_leaf:stats_tick",
+                    "arguments": {
+                        "change": "endurance"
+                    }
+                },
+                "action_on_release": {
+                    "type": "origins:change_resource",
+                    "resource": "new_leaf:stats_charge",
+                    "operation": "set",
+                    "change": 0
+                },
+                "press_condition": {
+                    "type": "origins:resource",
+                    "resource": "new_leaf:stats_endurance",
+                    "comparison": "!=",
+                    "compare_to": 50
+                }
+            },
+            {
+                "type": "apoli:image",
+                "anchor": "center",
+                "texture_location": "new_leaf:textures/gui/main/black.png",
+                "x": -82,
+                "y": -15,
+                "width": 26,
+                "height": 9
+            },
+            {
+                "type": "apoli:image",
+                "anchor": "center",
+                "texture_location": "new_leaf:textures/gui/main/battery.png",
+                "x": -82,
+                "y": -15,
+                "width": 26,
+                "height": 7,
+                "progress": "new_leaf:stats_endurance / 50"
+            },
+
+            {
+                "type": "apoli:button",
+                "text": "Intelligence",
+                "anchor": "center",
+                "x": -130,
+                "y": 0,
+                "height": 9,
+                "width": 30,
+                "texture_location": "new_leaf:textures/projectile/blank.png"
+            },
+            {
+                "__comment": "Bar Four",
+                "type": "apoli:button",
+                "anchor": "center",
+                "x": -100,
+                "y": 0,
+                "texture_location": "new_leaf:textures/gui/main/minus.png",
+                "hover_texture_location": "new_leaf:textures/gui/main/minus_highlighted.png",
+                "disabled_texture_location": "new_leaf:textures/gui/main/minus_no.png",
+                "width": 9,
+                "height": 9,
+                "action_on_press": {
+                    "type": "apoli:macro",
+                    "macro": "new_leaf:stats_changed",
+                    "arguments": {
+                        "change": "intelligence"
+                    }
+                },
+                "action_while_pressed": {
+                    "type": "apoli:macro",
+                    "macro": "new_leaf:stats_tickd",
+                    "arguments": {
+                        "change": "intelligence"
+                    }
+                },
+                "action_on_release": {
+                    "type": "origins:change_resource",
+                    "resource": "new_leaf:stats_charge",
+                    "operation": "set",
+                    "change": 0
+                },
+                "press_condition": {
+                    "type": "origins:resource",
+                    "resource": "new_leaf:stats_intelligence",
+                    "comparison": "!=",
+                    "compare_to": 0
+                }
+            },
+            {
+                "type": "apoli:button",
+                "anchor": "center",
+                "x": -65,
+                "y": 0,
+                "texture_location": "new_leaf:textures/gui/main/plus.png",
+                "hover_texture_location": "new_leaf:textures/gui/main/plus_highlighted.png",
+                "disabled_texture_location": "new_leaf:textures/gui/main/plus_no.png",
+                "width": 9,
+                "height": 9,
+                "action_on_press": {
+                    "type": "apoli:macro",
+                    "macro": "new_leaf:stats_change",
+                    "arguments": {
+                        "change": "intelligence"
+                    }
+                },
+                "action_while_pressed": {
+                    "type": "apoli:macro",
+                    "macro": "new_leaf:stats_tick",
+                    "arguments": {
+                        "change": "intelligence"
+                    }
+                },
+                "action_on_release": {
+                    "type": "origins:change_resource",
+                    "resource": "new_leaf:stats_charge",
+                    "operation": "set",
+                    "change": 0
+                },
+                "press_condition": {
+                    "type": "origins:resource",
+                    "resource": "new_leaf:stats_intelligence",
+                    "comparison": "!=",
+                    "compare_to": 50
+                }
+            },
+            {
+                "type": "apoli:image",
+                "anchor": "center",
+                "texture_location": "new_leaf:textures/gui/main/black.png",
+                "x": -82,
+                "y": 0,
+                "width": 26,
+                "height": 9
+            },
+            {
+                "type": "apoli:image",
+                "anchor": "center",
+                "texture_location": "new_leaf:textures/gui/main/battery.png",
+                "x": -82,
+                "y": 0,
+                "width": 26,
+                "height": 7,
+                "progress": "new_leaf:stats_intelligence / 50"
+            },
+
+            {
+                "type": "apoli:button",
+                "text": "Constitution",
+                "anchor": "center",
+                "x": -130,
+                "y": 15,
+                "height": 9,
+                "width": 30,
+                "texture_location": "new_leaf:textures/projectile/blank.png"
+            },
+            {
+                "__comment": "Bar Five",
+                "type": "apoli:button",
+                "anchor": "center",
+                "x": -100,
+                "y": 15,
+                "texture_location": "new_leaf:textures/gui/main/minus.png",
+                "hover_texture_location": "new_leaf:textures/gui/main/minus_highlighted.png",
+                "disabled_texture_location": "new_leaf:textures/gui/main/minus_no.png",
+                "width": 9,
+                "height": 9,
+                "action_on_press": {
+                    "type": "apoli:macro",
+                    "macro": "new_leaf:stats_changed",
+                    "arguments": {
+                        "change": "constitution"
+                    }
+                },
+                "action_while_pressed": {
+                    "type": "apoli:macro",
+                    "macro": "new_leaf:stats_tickd",
+                    "arguments": {
+                        "change": "constitution"
+                    }
+                },
+                "action_on_release": {
+                    "type": "origins:change_resource",
+                    "resource": "new_leaf:stats_charge",
+                    "operation": "set",
+                    "change": 0
+                },
+                "press_condition": {
+                    "type": "origins:resource",
+                    "resource": "new_leaf:stats_constitution",
+                    "comparison": "!=",
+                    "compare_to": 0
+                }
+            },
+            {
+                "type": "apoli:button",
+                "anchor": "center",
+                "x": -65,
+                "y": 15,
+                "texture_location": "new_leaf:textures/gui/main/plus.png",
+                "hover_texture_location": "new_leaf:textures/gui/main/plus_highlighted.png",
+                "disabled_texture_location": "new_leaf:textures/gui/main/plus_no.png",
+                "width": 9,
+                "height": 9,
+                "action_on_press": {
+                    "type": "apoli:macro",
+                    "macro": "new_leaf:stats_change",
+                    "arguments": {
+                        "change": "constitution"
+                    }
+                },
+                "action_while_pressed": {
+                    "type": "apoli:macro",
+                    "macro": "new_leaf:stats_tick",
+                    "arguments": {
+                        "change": "constitution"
+                    }
+                },
+                "action_on_release": {
+                    "type": "origins:change_resource",
+                    "resource": "new_leaf:stats_charge",
+                    "operation": "set",
+                    "change": 0
+                },
+                "press_condition": {
+                    "type": "origins:resource",
+                    "resource": "new_leaf:stats_constitution",
+                    "comparison": "!=",
+                    "compare_to": 50
+                }
+            },
+            {
+                "type": "apoli:image",
+                "anchor": "center",
+                "texture_location": "new_leaf:textures/gui/main/black.png",
+                "x": -82,
+                "y": 15,
+                "width": 26,
+                "height": 9
+            },
+            {
+                "type": "apoli:image",
+                "anchor": "center",
+                "texture_location": "new_leaf:textures/gui/main/battery.png",
+                "x": -82,
+                "y": 15,
+                "width": 26,
+                "height": 7,
+                "progress": "new_leaf:stats_constitution / 50"
+            },
+
+            {
+                "type": "apoli:button",
+                "text": "Willpower",
+                "anchor": "center",
+                "x": -130,
+                "y": 30,
+                "height": 9,
+                "width": 30,
+                "texture_location": "new_leaf:textures/projectile/blank.png"
+            },
+            {
+                "__comment": "Bar Six",
+                "type": "apoli:button",
+                "anchor": "center",
+                "x": -100,
+                "y": 30,
+                "texture_location": "new_leaf:textures/gui/main/minus.png",
+                "hover_texture_location": "new_leaf:textures/gui/main/minus_highlighted.png",
+                "disabled_texture_location": "new_leaf:textures/gui/main/minus_no.png",
+                "width": 9,
+                "height": 9,
+                "action_on_press": {
+                    "type": "apoli:macro",
+                    "macro": "new_leaf:stats_changed",
+                    "arguments": {
+                        "change": "willpower"
+                    }
+                },
+                "action_while_pressed": {
+                    "type": "apoli:macro",
+                    "macro": "new_leaf:stats_tickd",
+                    "arguments": {
+                        "change": "willpower"
+                    }
+                },
+                "action_on_release": {
+                    "type": "origins:change_resource",
+                    "resource": "new_leaf:stats_charge",
+                    "operation": "set",
+                    "change": 0
+                },
+                "press_condition": {
+                    "type": "origins:resource",
+                    "resource": "new_leaf:stats_willpower",
+                    "comparison": "!=",
+                    "compare_to": 0
+                }
+            },
+            {
+                "type": "apoli:button",
+                "anchor": "center",
+                "x": -65,
+                "y": 30,
+                "texture_location": "new_leaf:textures/gui/main/plus.png",
+                "hover_texture_location": "new_leaf:textures/gui/main/plus_highlighted.png",
+                "disabled_texture_location": "new_leaf:textures/gui/main/plus_no.png",
+                "width": 9,
+                "height": 9,
+                "action_on_press": {
+                    "type": "apoli:macro",
+                    "macro": "new_leaf:stats_change",
+                    "arguments": {
+                        "change": "willpower"
+                    }
+                },
+                "action_while_pressed": {
+                    "type": "apoli:macro",
+                    "macro": "new_leaf:stats_tick",
+                    "arguments": {
+                        "change": "willpower"
+                    }
+                },
+                "action_on_release": {
+                    "type": "origins:change_resource",
+                    "resource": "new_leaf:stats_charge",
+                    "operation": "set",
+                    "change": 0
+                },
+                "press_condition": {
+                    "type": "origins:resource",
+                    "resource": "new_leaf:stats_willpower",
+                    "comparison": "!=",
+                    "compare_to": 50
+                }
+            },
+            {
+                "type": "apoli:image",
+                "anchor": "center",
+                "texture_location": "new_leaf:textures/gui/main/black.png",
+                "x": -82,
+                "y": 30,
+                "width": 26,
+                "height": 9
+            },
+            {
+                "type": "apoli:image",
+                "anchor": "center",
+                "texture_location": "new_leaf:textures/gui/main/battery.png",
+                "x": -82,
+                "y": 30,
+                "width": 26,
+                "height": 7,
+                "progress": "new_leaf:stats_willpower / 50"
+            },
+
+            {
+                "type": "apoli:button",
+                "text": "Wisdom",
+                "anchor": "center",
+                "x": -130,
+                "y": 45,
+                "height": 9,
+                "width": 30,
+                "texture_location": "new_leaf:textures/projectile/blank.png"
+            },
+            {
+                "__comment": "Bar Seven",
+                "type": "apoli:button",
+                "anchor": "center",
+                "x": -100,
+                "y": 45,
+                "texture_location": "new_leaf:textures/gui/main/minus.png",
+                "hover_texture_location": "new_leaf:textures/gui/main/minus_highlighted.png",
+                "disabled_texture_location": "new_leaf:textures/gui/main/minus_no.png",
+                "width": 9,
+                "height": 9,
+                "action_on_press": {
+                    "type": "apoli:macro",
+                    "macro": "new_leaf:stats_changed",
+                    "arguments": {
+                        "change": "wisdom"
+                    }
+                },
+                "action_while_pressed": {
+                    "type": "apoli:macro",
+                    "macro": "new_leaf:stats_tickd",
+                    "arguments": {
+                        "change": "wisdom"
+                    }
+                },
+                "action_on_release": {
+                    "type": "origins:change_resource",
+                    "resource": "new_leaf:stats_charge",
+                    "operation": "set",
+                    "change": 0
+                },
+                "press_condition": {
+                    "type": "origins:resource",
+                    "resource": "new_leaf:stats_wisdom",
+                    "comparison": "!=",
+                    "compare_to": 0
+                }
+            },
+            {
+                "type": "apoli:button",
+                "anchor": "center",
+                "x": -65,
+                "y": 45,
+                "texture_location": "new_leaf:textures/gui/main/plus.png",
+                "hover_texture_location": "new_leaf:textures/gui/main/plus_highlighted.png",
+                "disabled_texture_location": "new_leaf:textures/gui/main/plus_no.png",
+                "width": 9,
+                "height": 9,
+                "action_on_press": {
+                    "type": "apoli:macro",
+                    "macro": "new_leaf:stats_change",
+                    "arguments": {
+                        "change": "wisdom"
+                    }
+                },
+                "action_while_pressed": {
+                    "type": "apoli:macro",
+                    "macro": "new_leaf:stats_tick",
+                    "arguments": {
+                        "change": "wisdom"
+                    }
+                },
+                "action_on_release": {
+                    "type": "origins:change_resource",
+                    "resource": "new_leaf:stats_charge",
+                    "operation": "set",
+                    "change": 0
+                },
+                "press_condition": {
+                    "type": "origins:resource",
+                    "resource": "new_leaf:stats_wisdom",
+                    "comparison": "!=",
+                    "compare_to": 50
+                }
+            },
+            {
+                "type": "apoli:image",
+                "anchor": "center",
+                "texture_location": "new_leaf:textures/gui/main/black.png",
+                "x": -82,
+                "y": 45,
+                "width": 26,
+                "height": 9
+            },
+            {
+                "type": "apoli:image",
+                "anchor": "center",
+                "texture_location": "new_leaf:textures/gui/main/battery.png",
+                "x": -82,
+                "y": 45,
+                "width": 26,
+                "height": 7,
+                "progress": "new_leaf:stats_wisdom / 50"
+            }
+        ],
+        "key": "key.origins.primary_active"
+    }
+}

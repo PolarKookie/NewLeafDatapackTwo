@@ -1,0 +1,439 @@
+{
+    "type": "origins:multiple",
+
+    "gui_temp": {
+        "type": "apoli:gui",
+        "title": "",
+        "show_inventory": false,
+        "show_vanilla_background": false,
+        "memory": true,
+        "elements": [
+            {
+                "type": "apoli:image",
+                "texture_location": "new_leaf:textures/gui/main/gui_background.png",
+                "x": 0,
+                "y": 0,
+                "width": 349,
+                "height": 187,
+                "anchor": "center"
+            },
+            {
+                "type": "apoli:image",
+                "texture_location": "new_leaf:textures/gui/main/outline.png",
+                "x": 0,
+                "y": 0,
+                "width": 349,
+                "height": 187,
+                "anchor": "center"
+            },
+            {
+                "type": "apoli:image",
+                "texture_location": "new_leaf:textures/gui/main/player_holder.png",
+                "x": 128,
+                "y": -10,
+                "width": 38,
+                "height": 92,
+                "anchor": "center"
+            },
+            {
+                "type": "apoli:button",
+                "texture_location": "new_leaf:textures/gui/main/unselected_slot.png",
+                "hover_texture_location": "new_leaf:textures/gui/main/unselected_slot_covered.png",
+                "x": -145,
+                "y": -98,
+                "width": 42,
+                "height": 12,
+                "anchor": "center",
+                "action_on_press": {
+                    "type": "apoli:open_gui",
+                    "power": "new_leaf:gui_gui"
+                }
+            },
+            {
+                "type": "apoli:button",
+                "texture_location": "new_leaf:textures/gui/main/selected_slot.png",
+                "x": -102,
+                "y": -100,
+                "width": 42,
+                "height": 16,
+                "anchor": "center"
+            },
+            {
+                "type": "apoli:button",
+                "texture_location": "new_leaf:textures/gui/main/unselected_slot.png",
+                "hover_texture_location": "new_leaf:textures/gui/main/unselected_slot_covered.png",
+                "x": -59,
+                "y": -98,
+                "width": 42,
+                "height": 12,
+                "anchor": "center"
+            },
+            {
+                "type": "apoli:button",
+                "texture_location": "new_leaf:textures/gui/main/unselected_slot.png",
+                "hover_texture_location": "new_leaf:textures/gui/main/unselected_slot_covered.png",
+                "x": -16,
+                "y": -98,
+                "width": 42,
+                "height": 12,
+                "anchor": "center"
+            },
+            
+            {
+                "type": "apoli:entity",
+                "selector": "@s",
+                "x": 128,
+                "y": -10,
+                "anchor": "center"
+            },
+            {
+                "type": "apoli:text",
+                "text": "§l§n$(player)",
+                "x": 128,
+                "y": -74,
+                "anchor": "center",
+                "color": "#FFAFFD"
+            },
+            {
+                "type": "apoli:text",
+                "text": "Health: $(floor(health))/$(max_health)§l🖤",
+                "x": 128,
+                "y": 45,
+                "anchor": "center",
+                "color": "#FFAFFD"
+            },
+            {
+                "type": "apoli:text",
+                "text": "Experience: $(xp_level)",
+                "x": 128,
+                "y": 55,
+                "anchor": "center",
+                "color": "#FFAFFD"
+            },
+            {
+                "type": "apoli:text",
+                "text": "Armor: $(armor)",
+                "x": 128,
+                "y": 65,
+                "anchor": "center",
+                "color": "#FFAFFD"
+            },
+            {
+                "type": "apoli:text",
+                "text": "Applied Points: $(new_leaf:stats_agility + new_leaf:stats_strength + new_leaf:stats_endurance + new_leaf:stats_intelligence + new_leaf:stats_constitution + new_leaf:stats_willpower + new_leaf:stats_wisdom)",
+                "x": 128,
+                "y": 75,
+                "anchor": "center",
+                "color": "#FFAFFD",
+                "scale": 0.9
+            },
+
+            {
+                "type": "apoli:image",
+                "texture_location": "new_leaf:textures/gui/ichor/scary_monsters/scary_monsters.png",
+                "x": 30,
+                "y": -50,
+                "width": 57,
+                "height": 57,
+                "anchor": "center"
+            },
+            {
+                "type": "apoli:image",
+                "texture_location": "new_leaf:textures/gui/main/ichor_outline.png",
+                "x": 30,
+                "y": -50,
+                "width": 75,
+                "height": 75,
+                "anchor": "center"
+            },
+            {
+                "type": "apoli:text",
+                "text": "§3Scary §9Monsters",
+                "x": 40,
+                "y": -7,
+                "width": 100,
+                "height": 12,
+                "anchor": "center"
+            },
+            {
+                "type": "apoli:text",
+                "text": "Ichor",
+                "x": -115,
+                "y": -77,
+                "width": 100,
+                "height": 12,
+                "anchor": "center",
+                "color": "#FFAFFD",
+                "scale": 2.5
+            },
+            {
+                "type": "apoli:text",
+                "text": "Passives:",
+                "x": -112,
+                "y": -53,
+                "width": 100,
+                "height": 12,
+                "anchor": "center",
+                "color": "#FFAFFD",
+                "scale": 1.2
+            },
+            {
+                "type": "apoli:image",
+                "texture_location": "new_leaf:textures/gui/main/ability_holder.png",
+                "x": -94,
+                "y": -32,
+                "width": 103,
+                "height": 20,
+                "anchor": "center"
+            },
+            {
+                "type": "apoli:image",
+                "texture_location": "new_leaf:textures/gui/ichor/scary_monsters/back_in_anger.png",
+                "x": -134,
+                "y": -32,
+                "width": 16,
+                "height": 16,
+                "anchor": "center"
+            },
+            {
+                "type": "apoli:button",
+                "texture_location": "new_leaf:textures/gui/ichor/lock.png",
+                "x": -131,
+                "y": -32,
+                "width": 16,
+                "height": 16,
+                "anchor": "center",
+                "action_on_press": {
+                    "type": "origins:and",
+                    "actions": [
+                        {
+                            "type": "origins:if_else",
+                            "condition": {
+                                "type": "origins:and",
+                                "conditions": [
+                                    {
+                                        "type": "origins:resource",
+                                        "resource": "*:*_take_damage_condition",
+                                        "comparison": "==",
+                                        "compare_to": 1000
+                                    },
+                                    {
+                                        "type": "origins:advancement",
+                                        "advancement": "minecraft:adventure/kill_a_mob"
+                                    }
+                                ]
+                            },
+                            "if_action": {
+                                "type": "origins:and",
+                                "actions": [
+                                    {
+                                        "type": "origins:execute_command",
+                                        "command": "playsound minecraft:block.bamboo_wood_trapdoor.open master @s ~ ~ ~ 1 1"
+                                    },
+                                    {
+                                        "type": "origins:execute_command",
+                                        "command": "playsound minecraft:block.beacon.activate master @a ~ ~ ~ 0.25 1.5"
+                                    },
+                                    {
+                                        "type": "origins:change_resource",
+                                        "resource": "*:*_back_in_anger_unlocked",
+                                        "operation": "set",
+                                        "change": 1
+                                    }
+                                ]
+                            },
+                            "else_action": {
+                                "type": "origins:execute_command",
+                                "command": "playsound minecraft:block.iron_trapdoor.close master @s ~ ~ ~ 1 1.5"
+                            }
+                        }
+                    ]
+                },
+                "condition":{
+                    "type": "origins:resource",
+                    "resource": "*:*_back_in_anger_unlocked",
+                    "comparison": "==",
+                    "compare_to": 0
+                }
+            },
+            {
+                "type": "apoli:tooltip",
+                "tooltip": [
+                    "§9Back in Anger", 
+                    "§7A bar that builds up when you take damage,", 
+                    "§7but drains when you heal/passively. The more full this bar is the more damage", 
+                    "§7you and your monsters will deal.",
+                    "",
+                    "§8Conditions:",
+                    "§cAdvancement: Monster Hunter",
+                    "§cQuest: Take $(*:*_take_damage_condition)/1000 Damage"
+                ],
+                "x": -131,
+                "y": -32,
+                "width": 16,
+                "height": 16,
+                "anchor": "center"
+            },
+            {
+                "type": "apoli:button",
+                "x": -38,
+                "y": -33,
+                "width": 11,
+                "height": 17,
+                "texture_location": "new_leaf:textures/gui/main/right_arrow.png",
+                "disabled_texture_location": "new_leaf:textures/gui/main/right_arrow_no.png",
+                "anchor": "center",
+                "press_condition": {
+                    "type": "origins:living",
+                    "inverted": true
+                }
+            },
+            {
+                "type": "apoli:button",
+                "x": -150,
+                "y": -32,
+                "width": 11,
+                "height": 17,
+                "texture_location": "new_leaf:textures/gui/main/left_arrow.png",
+                "disabled_texture_location": "new_leaf:textures/gui/main/left_arrow_no.png",
+                "anchor": "center",
+                "press_condition": {
+                    "type": "origins:living",
+                    "inverted": true
+                }
+            },
+
+            {
+                "type": "apoli:text",
+                "text": "Abilities:",
+                "x": -112,
+                "y": 17,
+                "width": 100,
+                "height": 12,
+                "anchor": "center",
+                "color": "#FFAFFD",
+                "scale": 1.2
+            },
+            {
+                "type": "apoli:image",
+                "texture_location": "new_leaf:textures/gui/main/ability_holder.png",
+                "x": -94,
+                "y": 38,
+                "width": 103,
+                "height": 20,
+                "anchor": "center"
+            },
+            {
+                "type": "apoli:button",
+                "x": -38,
+                "y": 37,
+                "width": 11,
+                "height": 17,
+                "texture_location": "new_leaf:textures/gui/main/right_arrow.png",
+                "disabled_texture_location": "new_leaf:textures/gui/main/right_arrow_no.png",
+                "anchor": "center",
+                "press_condition": {
+                    "type": "origins:living"
+                }
+            },
+            {
+                "type": "apoli:button",
+                "x": -150,
+                "y": 38,
+                "width": 11,
+                "height": 17,
+                "texture_location": "new_leaf:textures/gui/main/left_arrow.png",
+                "disabled_texture_location": "new_leaf:textures/gui/main/left_arrow_no.png",
+                "anchor": "center",
+                "press_condition": {
+                    "type": "origins:living",
+                    "inverted": true
+                }
+            },
+            {
+                "type": "apoli:text",
+                "text": "§7User: Diego Brando",
+                "x": 42,
+                "y": 5,
+                "width": 100,
+                "height": 12,
+                "anchor": "center",
+                "scale": 0.8
+            },
+            {
+                "type": "apoli:text",
+                "text": "§7Type: Soul Manifestation",
+                "x": 39,
+                "y": 15,
+                "width": 100,
+                "height": 12,
+                "anchor": "center",
+                "scale": 0.7
+            },
+            {
+                "type": "apoli:text",
+                "text": "§aStyle: N/A",
+                "x": 55,
+                "y": 85,
+                "width": 100,
+                "height": 12,
+                "anchor": "center",
+                "scale": 1
+            },
+            {
+                "type": "apoli:tooltip",
+                "tooltip": [
+                    "§7This Ichor does not have a style."
+                ],
+                "x": 55,
+                "y": 85,
+                "width": 70,
+                "height": 12,
+                "anchor": "center"
+            },
+            {
+                "type": "apoli:tooltip",
+                "tooltip": [
+                    "§3Scary §9Monsters", 
+                    "§f-------------------", 
+                    "§7A stand that lets you turn yourself and others into dinosaurs with a", 
+                    "§7virus, though emotions are heavy when you use this stand.",
+                    "§7It also allows you to turn people to stone, and sculpt them into objects!"
+                ],
+                "x": "40",
+                "y": "-7",
+                "width": 100,
+                "height": 12,
+                "anchor": "center"
+            }
+        ],
+        "key": "key.origins.ternary_active"
+    },
+
+    "take_damage_condition": {
+        "type": "origins:resource",
+        "min": 0,
+        "max": 1000
+    },
+
+    "take_damage": {
+        "type": "origins:action_when_hit",
+        "self_action": {
+            "type": "origins:change_resource",
+            "resource": "*:*_take_damage_condition",
+            "operation": "add",
+            "change": "damage"
+        },
+        "damage_condition":{
+            "type": "origins:name",
+            "name": "genericKill",
+            "inverted": true
+        }
+    },
+
+    "back_in_anger_unlocked": {
+        "type": "origins:resource",
+        "min": 0,
+        "max": 1
+    }
+}

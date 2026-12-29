@@ -1,0 +1,18 @@
+{
+    "type": "aea:replace_texture",
+    "rules": [
+        {
+            "textures": {
+                "#minecraft:logs": {
+                    "side": "minecraft:item/diamond_pickaxe",
+                    "end": "minecraft:item/diamond_sword"
+                }
+            },
+            "block_condition": {
+                "type": "apoli:height",
+                "comparison": "<",
+                "compare_to": 0
+            }
+        }
+    ]
+}

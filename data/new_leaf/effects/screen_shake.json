@@ -1,0 +1,10 @@
+{
+    "type": "neutral",
+    "powers": [
+        "new_leaf:effects/screen_shake"
+    ],
+    "r": 0,
+    "g": 0,
+    "b": 0,
+    "name": "Screen Shake"
+}

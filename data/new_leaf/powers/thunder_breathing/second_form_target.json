@@ -1,0 +1,246 @@
+{
+    "type": "apoli:multiple",
+
+    "res": {
+        "type": "apoli:resource",
+        "min": 0,
+        "max": 3,
+        "max_action": {
+            "type": "apoli:and",
+            "actions": [
+                {
+                    "type": "apoli:delay",
+                    "action": {
+                        "type": "apoli:execute_command",
+                        "command": "power remove @s new_leaf:thunder_breathing/second_form_target"
+                    },
+                    "ticks": 15
+                }
+            ]
+        }
+    },
+
+    "ap": {
+        "type": "apoli:action_over_time",
+        "interval": 1,
+        "onset_delay": 2,
+        "rising_action": {
+            "type": "apoli:loop",
+            "action": {
+                "type": "apoli:and",
+                "actions": [
+                    {
+                        "type": "apoli:delay",
+                        "action": {
+                            "type": "apoli:change_resource",
+                            "resource": "*:*_res",
+                            "change": 1,
+                            "operation": "add"
+                        },
+                        "ticks": 7
+                    },
+                    {
+                        "type": "apoli:spawn_particles",
+                        "count": "rUni(3, 4)",
+                        "particle": {
+                            "type": "apoli:custom",
+                            "frames": 7,
+                            "frame_time": 1,
+                            "lifetime": 7,
+                            "lifetime_variation": 2,
+                            "texture": "new_leaf:textures/particle/lightning_slash.png",
+                            "size": 0.8,
+                            "size_variation": 1.25,
+                            "facing": "motion",
+                            "roll": 90,
+                            "color": "#4dc7ff",
+                            "emissive": true,
+                            "blend": "additive",
+                            "stretch": "rUni(1, 2)"
+                        },
+                        "spread": {
+                            "x": 0.5,
+                            "y": 0.5,
+                            "z": 0.5
+                        },
+                        "speed": 0.15,
+                        "space": "local",
+                        "offset_y": 1,
+                        "force": true
+                    },
+                    {
+                        "type": "apoli:spawn_particles",
+                        "count": "rUni(3, 4)",
+                        "particle": {
+                            "type": "apoli:custom",
+                            "frames": 7,
+                            "frame_time": 1,
+                            "lifetime": 7,
+                            "lifetime_variation": 2,
+                            "texture": "new_leaf:textures/particle/lightning_slash.png",
+                            "size": 0.8,
+                            "size_variation": 1.25,
+                            "facing": "motion",
+                            "roll": 90,
+                            "color": "#e5ff51",
+                            "emissive": true,
+                            "blend": "additive",
+                            "stretch": "rUni(1, 2)"
+                        },
+                        "spread": {
+                            "x": 0.5,
+                            "y": 0.5,
+                            "z": 0.5
+                        },
+                        "speed": 0.15,
+                        "space": "local",
+                        "offset_y": 1,
+                        "force": true
+                    },
+                    {
+                        "type": "apoli:spawn_particles",
+                        "count": "rUni(7, 9)",
+                        "particle": {
+                            "type": "apoli:custom",
+                            "frames": 7,
+                            "frame_time": 1,
+                            "lifetime": 7,
+                            "lifetime_variation": 2,
+                            "texture": "new_leaf:textures/particle/lightning_slash.png",
+                            "size": 0.3,
+                            "size_variation": 1.25,
+                            "facing": "motion",
+                            "roll": 90,
+                            "color": "#4dc7ff",
+                            "emissive": true,
+                            "blend": "additive",
+                            "stretch": "rUni(1, 2)"
+                        },
+                        "spread": {
+                            "x": 0.5,
+                            "y": 0.5,
+                            "z": 0.5
+                        },
+                        "speed": 0.25,
+                        "space": "local",
+                        "offset_y": 1,
+                        "force": true
+                    },
+                    {
+                        "type": "apoli:spawn_particles",
+                        "count": "rUni(7, 9)",
+                        "particle": {
+                            "type": "apoli:custom",
+                            "frames": 7,
+                            "frame_time": 1,
+                            "lifetime": 7,
+                            "lifetime_variation": 2,
+                            "texture": "new_leaf:textures/particle/lightning_slash.png",
+                            "size": 0.3,
+                            "size_variation": 1.25,
+                            "facing": "motion",
+                            "roll": 90,
+                            "color": "#e5ff51",
+                            "emissive": true,
+                            "blend": "additive",
+                            "stretch": "rUni(1, 2)"
+                        },
+                        "spread": {
+                            "x": 0.5,
+                            "y": 0.5,
+                            "z": 0.5
+                        },
+                        "speed": 0.25,
+                        "space": "local",
+                        "offset_y": 1,
+                        "force": true
+                    }
+                ]
+            },
+            "ticks": 3,
+            "value": 3
+        }
+    },
+
+    "cmrone": {
+        "type": "apoli:custom_model_render",
+        "texture_location": "new_leaf:textures/entity/enchanted_glint.png",
+        "render_as_overlay": true,
+        "render_type": "energy_swirl",
+        "scroll_speed": 0.1,
+        "scale": 1.05,
+        "red": 1,
+        "green": 1,
+        "blue": 0,
+        "alpha": "rUni(0, 1)",
+        "body_parts": "body"
+    },
+
+    "cmrtwo": {
+        "type": "apoli:custom_model_render",
+        "texture_location": "new_leaf:textures/entity/enchanted_glint.png",
+        "render_as_overlay": true,
+        "render_type": "energy_swirl",
+        "scroll_speed": 0.1,
+        "scale": 1.05,
+        "red": 1,
+        "green": 1,
+        "blue": 0,
+        "alpha": "rUni(0, 1)",
+        "body_parts": [
+            "left_arm",
+            "right_leg"
+        ],
+        "condition": {
+            "type": "apoli:resource",
+            "resource": "*:*_res",
+            "compare_to": 1,
+            "comparison": ">="
+        }
+    },
+
+    "cmrthree": {
+        "type": "apoli:custom_model_render",
+        "texture_location": "new_leaf:textures/entity/enchanted_glint.png",
+        "render_as_overlay": true,
+        "render_type": "energy_swirl",
+        "scroll_speed": 0.1,
+        "scale": 1.05,
+        "red": 1,
+        "green": 1,
+        "blue": 0,
+        "alpha": "rUni(0, 1)",
+        "body_parts": [
+            "right_arm",
+            "head"
+        ],
+        "condition": {
+            "type": "apoli:resource",
+            "resource": "*:*_res",
+            "compare_to": 2,
+            "comparison": ">="
+        }
+    },
+
+    "cmrfour": {
+        "type": "apoli:custom_model_render",
+        "texture_location": "new_leaf:textures/entity/enchanted_glint.png",
+        "render_as_overlay": true,
+        "render_type": "energy_swirl",
+        "scroll_speed": 0.1,
+        "scale": 1.05,
+        "red": 1,
+        "green": 1,
+        "blue": 0,
+        "alpha": "rUni(0, 1)",
+        "body_parts": [
+            "left_leg"
+        ],
+        "condition": {
+            "type": "apoli:resource",
+            "resource": "*:*_res",
+            "compare_to": 3,
+            "comparison": ">="
+        }
+    }
+}

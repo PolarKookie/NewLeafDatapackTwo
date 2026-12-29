@@ -1,0 +1,20 @@
+{
+    "name": {
+        "text": "Thunder Breathing",
+        "color": "#fbff00",
+        "bold": true
+    },
+    "description": {
+        "text": "Jigoro Kuwajima",
+        "color": "#936537",
+        "underlined": true
+    },
+    "icon": {
+        "item": "minecraft:horn_coral"
+    },
+    "powers": [
+        "new_leaf:thunder_breathing/first_form",
+        "new_leaf:thunder_breathing/second_form"
+    ],
+    "impact": 2
+}
