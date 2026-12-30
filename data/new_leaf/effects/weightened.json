@@ -1,0 +1,10 @@
+{
+    "type": "harmful",
+    "powers": [
+        "new_leaf:effects/modify_jump"
+    ],
+    "r": 0,
+    "g": 0,
+    "b": 0,
+    "name": "Weightened"
+}

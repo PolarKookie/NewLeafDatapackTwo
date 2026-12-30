@@ -1,0 +1,4 @@
+{
+    "type": "apoli:mob_ai",
+    "remove": ["all"]
+}

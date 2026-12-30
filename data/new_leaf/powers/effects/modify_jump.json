@@ -1,0 +1,29 @@
+{
+    "type": "apoli:multiple",
+
+    "jump": {
+        "type": "apoli:modify_jump",
+        "modifier": {
+            "value": "(nbt[active_effects[{id:\"new_leaf:weightened\"}].amplifier] / 255) * -1",
+            "operation": "add_base_late"
+        },
+        "condition": {
+            "type": "apoli:status_effect",
+            "effect": "new_leaf:weightened",
+            "max_amplifier": 100
+        }
+    },
+
+    "no": {
+        "type": "apoli:modify_jump",
+        "modifier": {
+            "value": 0,
+            "operation": "set_total"
+        },
+        "condition": {
+            "type": "apoli:status_effect",
+            "effect": "new_leaf:weightened",
+            "min_amplifier": 101
+        }
+    }
+}

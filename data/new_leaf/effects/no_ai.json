@@ -1,0 +1,10 @@
+{
+    "type": "harmful",
+    "powers": [
+        "new_leaf:effects/no_ai"
+    ],
+    "r": 0,
+    "g": 0,
+    "b": 0,
+    "name": "No AI"
+}

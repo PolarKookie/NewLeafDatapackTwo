@@ -24,6 +24,32 @@
         "type": "apoli:action_over_time",
         "interval": 1,
         "onset_delay": 2,
+        "entity_action": {
+            "type": "apoli:apply_effect",
+            "effects": [
+                {
+                    "amplifier": 255,
+                    "duration": 25,
+                    "effect": "minecraft:slowness",
+                    "show_icon": false,
+                    "show_particles": false
+                },
+                {
+                    "amplifier": 255,
+                    "duration": 25,
+                    "effect": "new_leaf:weightened",
+                    "show_icon": false,
+                    "show_particles": false
+                },
+                {
+                    "amplifier": 255,
+                    "duration": 25,
+                    "effect": "new_leaf:no_ai",
+                    "show_icon": false,
+                    "show_particles": false
+                }
+            ]
+        },
         "rising_action": {
             "type": "apoli:loop",
             "action": {
